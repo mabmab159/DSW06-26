@@ -1,0 +1,24 @@
+﻿@model IEnumerable<semana4web.Models.AlumnoModel>
+
+    <h1>Lista de alumnos</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Carrera</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var alumno in Model)
+        {
+            <tr>
+                <td>@alumno.Id</td>
+                <td>@alumno.Nombre</td>
+                <td>@alumno.Apellido</td>
+                <td>@alumno.Carrera</td>
+            </tr>
+        }
+    </tbody>

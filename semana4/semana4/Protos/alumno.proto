@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option csharp_namespace = "semana4";
+
+package alumno;
+
+service Alumno{
+	rpc GetAllAlumnos (Empty) returns (AlumnoCollectionResponse);
+	rpc GetAlumnoById (AlumnoId) returns (AlumnoResponse);
+	rpc SaveAlumno(AlumnoRequest) returns (AlumnoResponse);
+}
+
+message Empty{}
+message AlumnoId{
+	string id = 1;
+}
+message AlumnoRequest{
+	string id= 1;
+	string nombre=2;
+	string apellido=3;
+	string carrera=4;
+}
+message AlumnoResponse{
+	string id= 1;
+	string nombre=2;
+	string apellido=3;
+	string carrera=4;
+}
+message AlumnoCollectionResponse{
+	repeated AlumnoResponse alumnos=1;
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "semana4\\semana4.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "semana4web\\semana4web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

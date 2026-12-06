@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "pKfmiobg630=",
+  "dgSpecHash": "g5QiPoek9mA=",
   "success": true,
   "projectFilePath": "/Users/mabmab/Desktop/VM11/DSW06-26/semana1/semana1/semana1.csproj",
   "expectedPackageFiles": [
@@ -113,7 +113,10 @@
     "/Users/mabmab/.nuget/packages/system.data.datasetextensions/4.5.0/system.data.datasetextensions.4.5.0.nupkg.sha512",
     "/Users/mabmab/.nuget/packages/system.reflection.metadataloadcontext/8.0.0/system.reflection.metadataloadcontext.8.0.0.nupkg.sha512",
     "/Users/mabmab/.nuget/packages/system.security.cryptography.pkcs/10.0.13/system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
-    "/Users/mabmab/.nuget/packages/system.security.cryptography.protecteddata/10.0.13/system.security.cryptography.protecteddata.10.0.13.nupkg.sha512"
+    "/Users/mabmab/.nuget/packages/system.security.cryptography.protecteddata/10.0.13/system.security.cryptography.protecteddata.10.0.13.nupkg.sha512",
+    "/Users/mabmab/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/mabmab/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/mabmab/.nuget/packages/microsoft.netcore.app.host.osx-arm64/10.0.15/microsoft.netcore.app.host.osx-arm64.10.0.15.nupkg.sha512"
   ],
   "logs": [
     {

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\root\\source\\repos\\semana4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1748A8BC-920D-E800-6469-6AC74E03A3F1}|semana4\\semana4.csproj|c:\\users\\root\\source\\repos\\semana4\\semana4\\services\\alumnoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1748A8BC-920D-E800-6469-6AC74E03A3F1}|semana4\\semana4.csproj|solutionrelative:semana4\\services\\alumnoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1748A8BC-920D-E800-6469-6AC74E03A3F1}|semana4\\semana4.csproj|c:\\users\\root\\source\\repos\\semana4\\semana4\\protos\\alumno.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{1748A8BC-920D-E800-6469-6AC74E03A3F1}|semana4\\semana4.csproj|solutionrelative:semana4\\protos\\alumno.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlumnoService.cs",
+              "DocumentMoniker": "C:\\Users\\root\\source\\repos\\semana4\\semana4\\Services\\AlumnoService.cs",
+              "RelativeDocumentMoniker": "semana4\\Services\\AlumnoService.cs",
+              "ToolTip": "C:\\Users\\root\\source\\repos\\semana4\\semana4\\Services\\AlumnoService.cs*",
+              "RelativeToolTip": "semana4\\Services\\AlumnoService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:59:04.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "alumno.proto",
+              "DocumentMoniker": "C:\\Users\\root\\source\\repos\\semana4\\semana4\\Protos\\alumno.proto",
+              "RelativeDocumentMoniker": "semana4\\Protos\\alumno.proto",
+              "ToolTip": "C:\\Users\\root\\source\\repos\\semana4\\semana4\\Protos\\alumno.proto",
+              "RelativeToolTip": "semana4\\Protos\\alumno.proto",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-12-06T18:58:21.81Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
