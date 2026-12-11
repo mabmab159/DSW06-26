@@ -1,0 +1,2 @@
+obj/Debug/net10.0/Alumno.cs \
+obj/Debug/net10.0/AlumnoGrpc.cs: ../semana4/Protos/alumno.proto
